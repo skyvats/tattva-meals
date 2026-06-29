@@ -1,0 +1,6 @@
+{
+  "name": "Tattva Meals",
+  "description": "Premium, modern North Indian healthy home-style meal subscription platform with automated scheduling, transparent hygiene visits, and customizable menus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
