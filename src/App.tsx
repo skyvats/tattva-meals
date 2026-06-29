@@ -163,19 +163,19 @@ export default function App() {
       <div className="fixed bottom-6 left-6 z-40 flex flex-col gap-3">
         {/* Floating Call Button */}
         <a
-          href="tel:+919876543210"
+          href="tel:+917352770747"
           className="w-12 h-12 rounded-full bg-secondary hover:bg-secondary/95 text-white flex items-center justify-center shadow-lg hover:scale-110 transition-all duration-200 group relative"
           title="Call Helpline"
         >
           <PhoneCall className="w-5.5 h-5.5 animate-pulse" />
           <span className="absolute left-14 bg-zinc-900 text-white text-xs font-bold px-2.5 py-1 rounded shadow-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
-            Call support: +91 98765 43210
+            Call support: +91 73527 70747
           </span>
         </a>
 
         {/* Floating WhatsApp Chat Button */}
         <a
-          href="https://wa.me/919876543210?text=Hello%20Tattva%20Meals!%20I%20want%20to%20subscribe%20to%20your%20meal%20services."
+          href="https://wa.me/917352770747?text=Hello%20Tattva%20Meals!%20I%20want%20to%20subscribe%20to%20your%20meal%20services."
           target="_blank"
           rel="noopener noreferrer"
           className="w-12 h-12 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center shadow-lg hover:scale-110 transition-all duration-200 group relative"

@@ -125,7 +125,7 @@ export default function Navbar({ darkMode, setDarkMode, openSubscriptionModal, a
 
             {/* Quick Actions */}
             <a
-              href="tel:+919876543210"
+              href="tel:+917352770747"
               className="p-2.5 rounded-xl bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-700 transition-colors flex items-center justify-center cursor-pointer"
               title="Call Helpline"
             >
@@ -183,13 +183,13 @@ export default function Navbar({ darkMode, setDarkMode, openSubscriptionModal, a
                   <span className="text-sm font-semibold text-zinc-500 dark:text-zinc-400">Quick Support</span>
                   <div className="flex gap-2">
                     <a
-                      href="tel:+919876543210"
+                      href="tel:+917352770747"
                       className="p-2 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300"
                     >
                       <Phone className="w-4.5 h-4.5" />
                     </a>
                     <a
-                      href="https://wa.me/919876543210?text=Hello%20Tattva%20Meals!%20I%20am%20interested%20in%20your%20meal%20subscriptions."
+                      href="https://wa.me/917352770747?text=Hello%20Tattva%20Meals!%20I%20am%20interested%20in%20your%20meal%20subscriptions."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="p-2 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300"

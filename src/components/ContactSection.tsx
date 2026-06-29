@@ -71,8 +71,8 @@ export default function ContactSection() {
                   </div>
                   <div className="text-left space-y-0.5">
                     <p className="text-[10px] font-bold text-zinc-400 uppercase tracking-wider">Helpline Number</p>
-                    <a href="tel:+919876543210" className="text-sm font-bold text-zinc-800 dark:text-white hover:underline">
-                      +91 98765 43210
+                    <a href="tel:+917352770747" className="text-sm font-bold text-zinc-800 dark:text-white hover:underline">
+                      +91 73527 70747
                     </a>
                   </div>
                 </div>
@@ -84,12 +84,12 @@ export default function ContactSection() {
                   <div className="text-left space-y-0.5">
                     <p className="text-[10px] font-bold text-zinc-400 uppercase tracking-wider">Instant WhatsApp Chat</p>
                     <a
-                      href="https://wa.me/919876543210?text=Hello%20Tattva%20Meals!%20I%20have%20an%20enquiry%20about%20bulk%20meal%20subscriptions."
+                      href="https://wa.me/917352770747?text=Hello%20Tattva%20Meals!%20I%20have%20an%20enquiry%20about%20bulk%20meal%20subscriptions."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-sm font-bold text-zinc-800 dark:text-white hover:underline"
                     >
-                      +91 98765 43210 (Tap to Chat)
+                      +91 73527 70747 (Tap to Chat)
                     </a>
                   </div>
                 </div>

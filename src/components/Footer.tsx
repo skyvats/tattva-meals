@@ -160,8 +160,8 @@ export default function Footer({ onOpenLegalModal, openSubscriptionModal }: Foot
               </a>
             </li>
             <li>
-              <a href="tel:+919876543210" className="hover:text-white transition-colors text-zinc-400">
-                +91 98765 43210
+              <a href="tel:+917352770747" className="hover:text-white transition-colors text-zinc-400">
+                +91 73527 70747
               </a>
             </li>
             <li className="pt-2">

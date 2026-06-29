@@ -101,14 +101,14 @@ export default function FaqSection() {
           </div>
           <div className="flex gap-3 w-full sm:w-auto shrink-0">
             <a
-              href="tel:+919876543210"
+              href="tel:+917352770747"
               className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-primary-container hover:bg-primary-container/95 text-white font-extrabold text-xs shadow-md"
             >
               <PhoneCall className="w-4 h-4" />
               Call Now
             </a>
             <a
-              href="https://wa.me/919876543210?text=Hello%20Tattva%20Meals!%20I%20have%20some%20queries%20about%20your%20meal%20customization."
+              href="https://wa.me/917352770747?text=Hello%20Tattva%20Meals!%20I%20have%20some%20queries%20about%20your%20meal%20customization."
               target="_blank"
               rel="noopener noreferrer"
               className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl border border-zinc-200 dark:border-zinc-700 hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-300 font-bold text-xs"
